@@ -2,25 +2,57 @@
 <!DOCTYPE html>
 <html>
 <head>
-    <title>Simple Calculator</title>
+    <title>My Portfolio</title>
     <link rel="stylesheet" href="style.css">
 </head>
 <body>
 
-<h1>Simple Calculator</h1>
+<header>
+    <h1>My Portfolio</h1>
 
-<input type="number" id="n1" placeholder="First Number">
-<br><br>
+    <nav>
+        <a href="#home">Home</a>
+        <a href="#about">About</a>
+        <a href="#education">Education</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#contact">Contact</a>
+    </nav>
+</header>
 
-<input type="number" id="n2" placeholder="Second Number">
-<br><br>
+<section id="home">
+    <h1>Hello! I am Your Name</h1>
+    <p>Welcome to my personal portfolio.</p>
+    <button onclick="showMessage()">Click Me</button>
+    <p id="message"></p>
+</section>
 
-<button onclick="calculate('+')">Add</button>
-<button onclick="calculate('-')">Subtract</button>
-<button onclick="calculate('*')">Multiply</button>
-<button onclick="calculate('/')">Divide</button>
+<section id="about">
+    <h2>About Me</h2>
+    <p>I am a Computer Science student.</p>
+</section>
 
-<h2 id="result">Result:</h2>
+<section id="education">
+    <h2>Education</h2>
+    <p>B.Tech in CSE AI/ML</p>
+</section>
+
+<section id="skills">
+    <h2>My Skills</h2>
+    <p>HTML, CSS, JavaScript, Python</p>
+</section>
+
+<section id="projects">
+    <h2>My Projects</h2>
+    <p>Introduction Page</p>
+    <p>Registration Form</p>
+    <p>Simple Calculator</p>
+</section>
+
+<section id="contact">
+    <h2>Contact Me</h2>
+    <p>Email: yourname@example.com</p>
+</section>
 
 <script src="script.js"></script>
 
